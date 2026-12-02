@@ -1,0 +1,11 @@
+C:\Users\Нас\source\repos\ProDesign\ProDesign\bin\Debug\ProDesign.exe.config
+C:\Users\Нас\source\repos\ProDesign\ProDesign\bin\Debug\ProDesign.exe
+C:\Users\Нас\source\repos\ProDesign\ProDesign\bin\Debug\ProDesign.pdb
+C:\Users\Нас\source\repos\ProDesign\ProDesign\obj\Debug\ProDesign.csproj.AssemblyReference.cache
+C:\Users\Нас\source\repos\ProDesign\ProDesign\obj\Debug\ProDesign.Form1.resources
+C:\Users\Нас\source\repos\ProDesign\ProDesign\obj\Debug\ProDesign.Properties.Resources.resources
+C:\Users\Нас\source\repos\ProDesign\ProDesign\obj\Debug\ProDesign.csproj.GenerateResource.cache
+C:\Users\Нас\source\repos\ProDesign\ProDesign\obj\Debug\ProDesign.csproj.CoreCompileInputs.cache
+C:\Users\Нас\source\repos\ProDesign\ProDesign\obj\Debug\ProDesign.exe
+C:\Users\Нас\source\repos\ProDesign\ProDesign\obj\Debug\ProDesign.pdb
+C:\Users\Нас\source\repos\ProDesign\ProDesign\obj\Debug\ProDesign.UserInterface.resources

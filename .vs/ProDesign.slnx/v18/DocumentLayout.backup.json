@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041D\u0430\u0441\\source\\repos\\ProDesign\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6C32AF-500D-4E7A-A86B-1A73F04364BC}|ProDesign\\ProDesign.csproj|C:\\Users\\\u041D\u0430\u0441\\source\\repos\\ProDesign\\prodesign\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4F6C32AF-500D-4E7A-A86B-1A73F04364BC}|ProDesign\\ProDesign.csproj|solutionrelative:prodesign\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6C32AF-500D-4E7A-A86B-1A73F04364BC}|ProDesign\\ProDesign.csproj|C:\\Users\\\u041D\u0430\u0441\\source\\repos\\ProDesign\\prodesign\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F6C32AF-500D-4E7A-A86B-1A73F04364BC}|ProDesign\\ProDesign.csproj|solutionrelative:prodesign\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6C32AF-500D-4E7A-A86B-1A73F04364BC}|ProDesign\\ProDesign.csproj|c:\\users\\\u043D\u0430\u0441\\source\\repos\\prodesign\\prodesign\\userinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4F6C32AF-500D-4E7A-A86B-1A73F04364BC}|ProDesign\\ProDesign.csproj|solutionrelative:prodesign\\userinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6C32AF-500D-4E7A-A86B-1A73F04364BC}|ProDesign\\ProDesign.csproj|C:\\Users\\\u041D\u0430\u0441\\source\\repos\\ProDesign\\prodesign\\userinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F6C32AF-500D-4E7A-A86B-1A73F04364BC}|ProDesign\\ProDesign.csproj|solutionrelative:prodesign\\userinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserInterface.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0441\\source\\repos\\ProDesign\\ProDesign\\UserInterface.cs",
+              "RelativeDocumentMoniker": "ProDesign\\UserInterface.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0441\\source\\repos\\ProDesign\\ProDesign\\UserInterface.cs",
+              "RelativeToolTip": "ProDesign\\UserInterface.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADwvxsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T07:52:23.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserInterface.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0441\\source\\repos\\ProDesign\\ProDesign\\UserInterface.cs",
+              "RelativeDocumentMoniker": "ProDesign\\UserInterface.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0441\\source\\repos\\ProDesign\\ProDesign\\UserInterface.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "ProDesign\\UserInterface.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T07:19:50.246Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0441\\source\\repos\\ProDesign\\ProDesign\\Form1.cs",
+              "RelativeDocumentMoniker": "ProDesign\\Form1.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0441\\source\\repos\\ProDesign\\ProDesign\\Form1.cs*",
+              "RelativeToolTip": "ProDesign\\Form1.cs*",
+              "ViewState": "AgIAABAAAAAAAAAAAAAUwCIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T07:18:58.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0441\\source\\repos\\ProDesign\\ProDesign\\Form1.cs",
+              "RelativeDocumentMoniker": "ProDesign\\Form1.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0441\\source\\repos\\ProDesign\\ProDesign\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "RelativeToolTip": "ProDesign\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T06:51:53.12Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
