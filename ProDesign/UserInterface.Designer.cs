@@ -120,7 +120,7 @@
             // 
             this.textName.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.textName.Location = new System.Drawing.Point(205, 101);
-            this.textName.MaxLength = 100;
+            this.textName.MaxLength = 50;
             this.textName.Name = "textName";
             this.textName.Size = new System.Drawing.Size(632, 22);
             this.textName.TabIndex = 7;
@@ -165,6 +165,7 @@
             // 
             this.textBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.textBox1.Location = new System.Drawing.Point(205, 242);
+            this.textBox1.MaxLength = 1000;
             this.textBox1.Multiline = true;
             this.textBox1.Name = "textBox1";
             this.textBox1.Size = new System.Drawing.Size(632, 208);
@@ -202,6 +203,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(884, 521);
+            this.ControlBox = false;
             this.Controls.Add(this.buttonExit);
             this.Controls.Add(this.buttonSend);
             this.Controls.Add(this.textBox1);
